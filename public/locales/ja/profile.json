@@ -1,0 +1,38 @@
+{
+    "title": "マイプロフィール",
+    "full_name": "氏名",
+    "email": "メールアドレス",
+    "phone": "電話番号",
+    "language": "言語",
+    "language_uz": "O'zbekcha",
+    "language_ru": "Русский",
+    "language_en": "English",
+    "role": "役割",
+    "role_admin": "管理者",
+    "role_agent": "エージェント",
+    "role_customer": "お客様",
+    "save": "保存",
+    "saving": "保存中...",
+    "success": "プロフィールを更新しました",
+    "error_generic": "エラーが発生しました",
+    "error_load": "プロフィールを読み込めませんでした",
+    "email_dialog": {
+        "title": "メールアドレスを変更しますか？",
+        "current": "現在のメールアドレス",
+        "next": "新しいメールアドレス",
+        "description": "確認後、新しいメールアドレスでログインすることになります。",
+        "cancel": "キャンセル",
+        "confirm": "確認"
+    },
+    "bookings": {
+        "title": "予約一覧",
+        "empty": "まだ予約はありません",
+        "error_load": "予約を読み込めませんでした",
+        "adults_short": "大人",
+        "children_short": "子ども",
+        "status_pending": "確認待ち",
+        "status_confirmed": "確定",
+        "status_completed": "完了",
+        "status_cancelled": "キャンセル済み"
+    }
+}

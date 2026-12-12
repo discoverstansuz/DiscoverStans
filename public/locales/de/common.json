@@ -1,0 +1,25 @@
+{
+    "nav": {
+        "home": "Startseite",
+        "tours": "Touren",
+        "about": "Über uns",
+        "service": "Leistungen",
+        "contact": "Kontakt",
+        "login": "Anmelden",
+        "book": "Tour buchen",
+        "admin_panel": "Admin-Bereich",
+        "profile": "Mein Profil",
+        "logout": "Abmelden"
+    },
+    "footer": {
+        "about": "Wir organisieren unvergessliche Reisen durch Samarkand und Usbekistan – Geschichte, Kultur und Gastfreundschaft aus einer Hand.",
+        "quick_links": "Schnellzugriff",
+        "contact": "Kontakt",
+        "address": "Registan-Straße, Samarkand",
+        "follow": "Folgen Sie uns",
+        "rights": "Alle Rechte vorbehalten.",
+        "legal": "Rechtliches",
+        "offer": "Öffentliches Angebot",
+        "privacy": "Datenschutzerklärung"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "hero": {
+        "eyebrow": "Samarkand, Usbekistan",
+        "slide_1_title": "Entdecken Sie die Geheimnisse des Registan",
+        "slide_1_subtitle": "Tausend Jahre Geschichte direkt vor Ihren Augen",
+        "slide_2_title": "Die Seidenstraße erwartet Sie",
+        "slide_2_subtitle": "Geschichte bei jedem Schritt, Legenden an jeder Ecke",
+        "slide_3_title": "Erleben Sie die Pracht des Orients",
+        "slide_3_subtitle": "Kachelkunst, Kuppeln und unvergessliche Landschaften",
+        "slide_4_title": "Samarkand – eine Zeitmaschine",
+        "slide_4_subtitle": "Eine Stadt, in der Vergangenheit und Gegenwart verschmelzen",
+        "slide_5_title": "Jeder Stein erzählt eine Geschichte",
+        "slide_5_subtitle": "Ihre Reise beginnt genau hier",
+        "slide_6_title": "Unter freiem Himmel, mitten in der Geschichte",
+        "slide_6_subtitle": "Unvergessliche Tage warten auf Sie",
+        "cta_primary": "Touren ansehen",
+        "cta_secondary": "Über uns",
+        "search_placeholder": "Welche Tour oder Stadt interessiert Sie?",
+        "search_button": "Suchen",
+        "search_destinations_label": "Reiseziele",
+        "search_tours_label": "Touren",
+        "search_no_results": "Keine Ergebnisse gefunden"
+    },
+    "popular": {
+        "eyebrow": "Ausgewählte Reiseziele",
+        "title": "Beliebte Touren",
+        "days_short": "Tage",
+        "view": "Ansehen",
+        "view_all": "Alle Touren ansehen"
+    },
+    "destinations": {
+        "eyebrow": "Wohin soll es gehen?",
+        "title": "Wählen Sie Ihr Reiseziel",
+        "subtitle": "Jede Stadt erwartet Sie mit ihrer eigenen Geschichte und ihrem eigenen Rhythmus",
+        "tours_count": "Touren",
+        "explore": "Entdecken",
+        "view_all": "Alle Reiseziele"
+    },
+    "stats": {
+        "years": "Jahre Erfahrung",
+        "satisfaction": "Kundenzufriedenheit",
+        "adventures": "durchgeführte Reisen",
+        "travelers": "zufriedene Reisende"
+    },
+    "testimonials": {
+        "eyebrow": "Bewertungen",
+        "title": "Das sagen unsere Reisenden",
+        "review_1": "Die Samarkand-Tour war wirklich unvergesslich. Unser Guide war kompetent und herzlich und erzählte die Geschichte jedes Ortes auf faszinierende Weise.",
+        "review_2": "Hervorragende Organisation! Alles war genau geplant, ganz ohne Probleme. Buchara und Chiwa zu sehen war mein Traum – und er ist endlich wahr geworden.",
+        "review_3": "Der Registan-Platz war noch schöner, als ich ihn mir vorgestellt hatte. Das Team ist sehr professionell – absolut empfehlenswert!",
+        "review_4": "Eine gut organisierte Reise, auch wenn einige Tage recht voll waren. Insgesamt bin ich sehr zufrieden.",
+        "review_5": "Die Reise entlang der Seidenstraße war eines der schönsten Erlebnisse meines Lebens. Danke an das DiscoverStans-Team!"
+    }
+}

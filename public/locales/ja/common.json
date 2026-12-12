@@ -1,0 +1,25 @@
+{
+    "nav": {
+        "home": "ホーム",
+        "tours": "ツアー",
+        "about": "会社概要",
+        "service": "サービス",
+        "contact": "お問い合わせ",
+        "login": "ログイン",
+        "book": "ツアーを予約",
+        "admin_panel": "管理画面",
+        "profile": "マイプロフィール",
+        "logout": "ログアウト"
+    },
+    "footer": {
+        "about": "サマルカンドとウズベキスタンを巡る、忘れられない旅をお届けします。歴史、文化、そしておもてなしをひとつに。",
+        "quick_links": "クイックリンク",
+        "contact": "お問い合わせ",
+        "address": "サマルカンド、レギスタン通り",
+        "follow": "フォローする",
+        "rights": "All rights reserved.",
+        "legal": "法的情報",
+        "offer": "公開オファー",
+        "privacy": "プライバシーポリシー"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "hero": {
+        "eyebrow": "ウズベキスタン・サマルカンド",
+        "slide_1_title": "レギスタンの神秘を探る",
+        "slide_1_subtitle": "千年の歴史が、いま目の前に",
+        "slide_2_title": "シルクロードがあなたを待っています",
+        "slide_2_subtitle": "一歩ごとに歴史、角を曲がれば伝説",
+        "slide_3_title": "東洋の輝きを感じて",
+        "slide_3_subtitle": "タイル装飾、青いドーム、忘れられない景色",
+        "slide_4_title": "サマルカンド ― 時を超える街",
+        "slide_4_subtitle": "過去と現在が出会う場所",
+        "slide_5_title": "すべての石が物語を語る",
+        "slide_5_subtitle": "あなたの旅はここから始まります",
+        "slide_6_title": "青空の下、歴史の中へ",
+        "slide_6_subtitle": "忘れられない日々があなたを待っています",
+        "cta_primary": "ツアーを見る",
+        "cta_secondary": "私たちについて",
+        "search_placeholder": "気になるツアーや都市は？",
+        "search_button": "検索",
+        "search_destinations_label": "目的地",
+        "search_tours_label": "ツアー",
+        "search_no_results": "該当する結果がありません"
+    },
+    "popular": {
+        "eyebrow": "厳選された目的地",
+        "title": "人気のツアー",
+        "days_short": "日間",
+        "view": "詳細",
+        "view_all": "すべてのツアーを見る"
+    },
+    "destinations": {
+        "eyebrow": "旅先を選ぶ",
+        "title": "目的地を選ぶ",
+        "subtitle": "それぞれの街が、独自の歴史とリズムであなたを迎えます",
+        "tours_count": "件のツアー",
+        "explore": "見てみる",
+        "view_all": "すべての目的地"
+    },
+    "stats": {
+        "years": "年の経験",
+        "satisfaction": "お客様満足度",
+        "adventures": "催行ツアー数",
+        "travelers": "満足された旅行者"
+    },
+    "testimonials": {
+        "eyebrow": "お客様の声",
+        "title": "旅行者の声",
+        "review_1": "サマルカンドのツアーは本当に忘れられない体験でした。ガイドさんは知識豊富で温かく、どの場所の歴史もとても魅力的に話してくれました。",
+        "review_2": "素晴らしい手配でした！すべてが綿密に計画されていて、何の問題もありませんでした。ブハラとヒヴァを訪れるのが夢でしたが、ついに叶いました。",
+        "review_3": "レギスタン広場は想像以上に美しかったです。チームはとてもプロフェッショナルで、心からおすすめします！",
+        "review_4": "よく計画された旅でしたが、数日はかなり詰まったスケジュールでした。全体としてはとても満足しています。",
+        "review_5": "シルクロードの旅は人生で最高の体験のひとつでした。DiscoverStansの皆さん、ありがとうございました！"
+    }
+}

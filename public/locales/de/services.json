@@ -1,0 +1,33 @@
+{
+    "eyebrow": "Unsere Leistungen",
+    "title": "Die besten Lösungen für Ihre Reise",
+    "subtitle": "Sorgfältig gestaltete Leistungen von einem lokalen Team – mit voller Unterstützung bei jedem Schritt",
+    "meta_title": "Unsere Leistungen — DiscoverStans",
+    "meta_description": "Entdecken Sie die Reiseleistungen von DiscoverStans – von geführten Touren bis zur kompletten Reisebetreuung in Usbekistan und Zentralasien.",
+    "items": {
+        "transportation": {
+            "title": "Transport",
+            "text": "Komfortabler und zuverlässiger Transport in ganz Zentralasien – Flughafentransfers, Fahrten zwischen Städten und Privatfahrten mit professionellen Fahrern"
+        },
+        "visa_support": {
+            "title": "Visa-Service",
+            "text": "Wir helfen bei Visaberatung, Einladungsschreiben und Unterlagen für eine reibungslose, stressfreie Einreise"
+        },
+        "tours": {
+            "title": "Touren",
+            "text": "Sorgfältig zusammengestellte Gruppen- und Privattouren durch Usbekistan und Zentralasien – Kultur, Natur und authentische Erlebnisse"
+        },
+        "itineraries": {
+            "title": "Reiseplanung",
+            "text": "Unser Expertenteam übernimmt die gesamte Planung und Logistik und erstellt Ihnen einen detaillierten Reiseplan"
+        },
+        "insurance": {
+            "title": "Reiseversicherung",
+            "text": "Eine Reiseversicherung ist ein wichtiger Bestandteil jeder Reise und sorgt für Sicherheit und Schutz"
+        },
+        "corporate": {
+            "title": "Firmenreisen & B2B",
+            "text": "Maßgeschneiderte Reiselösungen für Geschäftsreisen, Konferenzen und Gruppenveranstaltungen mit persönlicher Betreuung"
+        }
+    }
+}

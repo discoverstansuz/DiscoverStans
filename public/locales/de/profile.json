@@ -1,0 +1,38 @@
+{
+    "title": "Mein Profil",
+    "full_name": "Vollständiger Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "language": "Sprache",
+    "language_uz": "O'zbekcha",
+    "language_ru": "Русский",
+    "language_en": "English",
+    "role": "Rolle",
+    "role_admin": "Admin",
+    "role_agent": "Agent",
+    "role_customer": "Kunde",
+    "save": "Speichern",
+    "saving": "Wird gespeichert...",
+    "success": "Profil aktualisiert",
+    "error_generic": "Etwas ist schiefgelaufen",
+    "error_load": "Profil konnte nicht geladen werden",
+    "email_dialog": {
+        "title": "E-Mail-Adresse ändern?",
+        "current": "Aktuelle E-Mail",
+        "next": "Neue E-Mail",
+        "description": "Nach der Bestätigung wird die neue E-Mail-Adresse für die Anmeldung verwendet.",
+        "cancel": "Abbrechen",
+        "confirm": "Bestätigen"
+    },
+    "bookings": {
+        "title": "Meine Buchungen",
+        "empty": "Sie haben noch keine Buchungen",
+        "error_load": "Buchungen konnten nicht geladen werden",
+        "adults_short": "Erw.",
+        "children_short": "Kinder",
+        "status_pending": "Ausstehend",
+        "status_confirmed": "Bestätigt",
+        "status_completed": "Abgeschlossen",
+        "status_cancelled": "Storniert"
+    }
+}
