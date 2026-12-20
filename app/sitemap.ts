@@ -4,6 +4,19 @@ import { getAllTours } from "@/lib/api";
 const BASE_URL = "https://discover-stans.uz";
 const STATIC_PATHS = ["", "/tours", "/about", "/services", "/contact"];
 const LOCALES = ["en", "uz", "ru", "de", "ja"];
+const TOURS_TIMEOUT_MS = 8000;
+
+// Re-generate the sitemap at most once an hour instead of on every request.
+export const revalidate = 3600;
+
+function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
+    return Promise.race([
+        promise,
+        new Promise<T>((_, reject) =>
+            setTimeout(() => reject(new Error("sitemap: tours request timed out")), ms)
+        ),
+    ]);
+}
 
 function localizedUrl(path: string, lng: string) {
     const prefix = lng === "en" ? "" : `/${lng}`;
@@ -25,7 +38,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
 
     try {
-        const items = await getAllTours();
+        const items = await withTimeout(getAllTours(), TOURS_TIMEOUT_MS);
         for (const lng of LOCALES) {
             for (const tour of items) {
                 entries.push({
@@ -36,7 +49,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
                 });
             }
         }
-    } catch {
+    } catch (error) {
+        // If the backend is down, still serve the static pages instead of a 500.
+        console.error("sitemap: failed to load tours", error);
     }
 
     return entries;
