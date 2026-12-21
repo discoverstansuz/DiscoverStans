@@ -10,6 +10,7 @@ const QUICK_LINKS = [
     { href: "/", key: "nav.home" },
     { href: "/tours", key: "nav.tours" },
     { href: "/about", key: "nav.about" },
+    { href: "/faq", key: "nav.faq" },
     { href: "/contact", key: "nav.contact" },
 ];
 
