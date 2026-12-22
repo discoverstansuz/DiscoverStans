@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { PricingOptions } from "./PricingOptions";
-import { BookingCard } from "./BookingCard";
+import { BookingCard, type BookingLabels } from "./BookingCard";
 import type { Tour, TourPricingOption } from "@/types";
 
 interface TourBookingPanelProps {
@@ -16,21 +16,7 @@ interface TourBookingPanelProps {
         max_people: string;
         som_currency: string;
     };
-    bookingLabels: {
-        from: string;
-        per_person: string;
-        date: string;
-        adults: string;
-        children: string;
-        book_now: string;
-        booking: string;
-        total: string;
-        full_name: string;
-        email: string;
-        phone: string;
-        success: string;
-        som_currency: string;
-    };
+    bookingLabels: BookingLabels;
 }
 
 export function TourBookingPanel({ tour, lng, usdRate, pricingLabels, bookingLabels }: TourBookingPanelProps) {
@@ -61,6 +47,7 @@ export function TourBookingPanel({ tour, lng, usdRate, pricingLabels, bookingLab
                 currency={activeCurrency}
                 usdRate={usdRate}
                 pricingOptionId={selected?.id}
+                lng={lng}
                 labels={bookingLabels}
             />
         </div>

@@ -323,7 +323,15 @@ export default async function TourDetailPage({ params }: Props) {
                                     full_name: t("full_name"),
                                     email: t("email"),
                                     phone: t("phone"),
+                                    notes: t("booking_notes"),
+                                    no_payment: t("booking_no_payment"),
+                                    success_title: t("booking_success_title"),
                                     success: t("booking_success"),
+                                    tour_date: t("booking_date"),
+                                    booking_number: t("booking_number"),
+                                    write_whatsapp: t("booking_whatsapp"),
+                                    book_again: t("booking_again"),
+                                    error: t("booking_error"),
                                     som_currency: t("som_currency"),
                                 }}
                             />
